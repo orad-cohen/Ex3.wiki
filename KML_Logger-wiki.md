@@ -12,3 +12,11 @@ When the game runs it activates the run method of KML_Logger which in turn begin
 Next up in real time, it makes a "snapshot" of all mobile items (robots and fruits) thus adding more and more KML data but each with a different time.
 
 At the end when all is done, the KML data gets written into a KML file which is ready to be used.
+
+http://maps.google.com/mapfiles/kml/paddle/red-stars.png Represents fruit of type apple
+
+http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png Represents fruit of type Banana
+
+http://maps.google.com/mapfiles/kml/shapes/webcam.png Represents Robot
+
+The edges and nodes are fairly obvious. 
