@@ -16,3 +16,5 @@ In this game we've been asked to create 3 main things:
 [(KML_Logger)](https://github.com/orad-cohen/Ex3/wiki/KML_Logger-wiki)
 [(MyGameGUI)](https://https://github.com/orad-cohen/Ex3/wiki/MyGameGUI-wiki)
 [(SimpleGameClient)](https://github.com/orad-cohen/Ex3/wiki/SimpleGameClient-wiki)
+
+These classes are the most important as they make for the biggest differences from the last project.
