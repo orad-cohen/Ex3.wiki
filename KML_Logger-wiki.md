@@ -9,7 +9,7 @@ The class operates by way of dividing the objects (Placemark) into multiple occu
 4. Adding fruit
 
 When the game runs it activates the run method of KML_Logger which in turn begins by adding all the nodes and edges into the KML data.
-Next up in real time, it makes a "snapshot" of all mobile items (robots and fruits) thus adding more and more KML data but each with a different time.
+Next up in real time, it makes a "snapshot" of all mobile items (robots and fruits) thus adding more and more KML data but each with a different "time stamp".
 
 At the end when all is done, the KML data gets written into a KML file which is ready to be used.
 
