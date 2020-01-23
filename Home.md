@@ -11,10 +11,10 @@ In this game we've been asked to create 3 main things:
 
 ###  **GameClient package classes**
 
-[(GameAuto)](https://https://github.com/orad-cohen/Ex3/wiki/GameAuto-wiki)
+[(GameAuto)](https://https://github.com/orad-cohen/Ex3/wiki/GameAuto)
 [(Gameclient)](https://github.com/orad-cohen/Ex3/wiki/GameClient)
-[(KML_Logger)](https://github.com/orad-cohen/Ex3/wiki/KML_Logger-wiki)
-[(MyGameGUI)](https://https://github.com/orad-cohen/Ex3/wiki/MyGameGUI-wiki)
-[(SimpleGameClient)](https://github.com/orad-cohen/Ex3/wiki/SimpleGameClient-wiki)
+[(KML_Logger)](https://github.com/orad-cohen/Ex3/wiki/KML_Logger)
+[(MyGameGUI)](https://https://github.com/orad-cohen/Ex3/wiki/MyGameGUI)
+[(SimpleGameClient)](https://github.com/orad-cohen/Ex3/wiki/SimpleGameClient)
 
 These classes are the most important as they make for the biggest differences from the last project.
