@@ -18,3 +18,6 @@ In this game we've been asked to create 3 main things:
 [(SimpleGameClient)](https://github.com/orad-cohen/Ex3/wiki/SimpleGameClient)
 
 These classes are the most important as they make for the biggest differences from the last project.
+
+
+Apologizes for the late hand in. We had trouble working with threads in the project which toke a lot of our precious time.
