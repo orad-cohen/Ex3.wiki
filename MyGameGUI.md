@@ -1,5 +1,3 @@
-MyGameGui class handles the basic graphic representation of the game for both the manual and automated mods which also extends Thread for real time functions.
+MyGameGui class handles the basic graphic representation of the game for both the manual and automated mods which also extends Thread for the GUI animation of robots and fruits.
 
-Besides that it also handles the general manual mode.
-
-At start it creates uses a init method to create all the edges and nodes from the ready levels, put them in a graph, and draws them.
+At start it creates uses a init method to create all the edges and nodes from the JSON ready levels, put them in a graph, and later draw them.
