@@ -11,7 +11,7 @@ In this game we've been asked to create 3 main things:
 
 ###  **GameClient package classes**
 
-[(GameAuto)](https://https://github.com/orad-cohen/Ex3/wiki/GameAuto)
+[(GameAuto)](https://github.com/orad-cohen/Ex3/wiki/GameAuto)
 [(Gameclient)](https://github.com/orad-cohen/Ex3/wiki/GameClient)
 [(KML_Logger)](https://github.com/orad-cohen/Ex3/wiki/KML_Logger)
 [(MyGameGUI)](https://github.com/orad-cohen/Ex3/wiki/MyGameGUI)
