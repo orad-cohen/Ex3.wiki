@@ -1,1 +1,1 @@
-dv
+This class is mostly used for utility methods to help with the game.
