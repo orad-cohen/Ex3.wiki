@@ -12,7 +12,7 @@ In this game we've been asked to create 3 main things:
 ###  **GameClient package classes**
 
 [(GameAuto)](https://https://github.com/orad-cohen/Ex3/wiki/GameAuto-wiki)
-[(Gameclient)]()
+[(Gameclient)](https://github.com/orad-cohen/Ex3/wiki/GameClient)
 [(KML_Logger)](https://github.com/orad-cohen/Ex3/wiki/KML_Logger-wiki)
 [(MyGameGUI)](https://https://github.com/orad-cohen/Ex3/wiki/MyGameGUI-wiki)
-[(SimpleGameClient)]()
+[(SimpleGameClient)](https://github.com/orad-cohen/Ex3/wiki/SimpleGameClient-wiki)
