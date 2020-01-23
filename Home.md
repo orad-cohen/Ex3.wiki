@@ -9,3 +9,10 @@ In this game we've been asked to create 3 main things:
 
 3. A class to handle KML files, as after every game the KML file will keep track of what happened in the game and give the option to view the occurrence in a map of Ariel.
 
+###  **GameClient package classes**
+
+[(GameAuto)](https://https://github.com/orad-cohen/Ex3/wiki/GameAuto-wiki)
+[(Gameclient)]()
+[(KML_Logger)](https://github.com/orad-cohen/Ex3/wiki/KML_Logger-wiki)
+[(MyGameGUI)](https://https://github.com/orad-cohen/Ex3/wiki/MyGameGUI-wiki)
+[(SimpleGameClient)]()
